@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collison Pitch</title>
+    <style>
+        body {
+            font-family: Optima, sans-serif;
+            color: black;
+            background-color: white;
+            /* Web 1.0 default margins/padding preserved */
+        }
+
+        img {
+            border: 1px solid black;
+        }
+
+        /* Dark Mode Toggle Button */
+        #theme-toggle {
+            cursor: pointer;
+            border: 1px solid black;
+            display: inline-block;
+            padding: 2px 4px;
+            user-select: none;
+        }
+
+        /* Dark Mode Styles */
+        body.dark-mode {
+            color: white;
+            background-color: black;
+        }
+
+        body.dark-mode img {
+            border: 1px solid white;
+            filter: invert(1);
+        }
+
+        body.dark-mode #theme-toggle {
+            border: 1px solid white;
+        }
+    </style>
+</head>
+<body>
+    <div style="text-align: right;">
+        <span id="theme-toggle" onclick="toggleTheme()" title="Toggle Dark Mode">◑</span>
+    </div>
+
+    <h1>Collison Pitch</h1>
+    <p>Targeting extremely Web 1.0 aesthetics.</p>
+
+    <h2>Overview</h2>
+    <p>This is a plain HTML document demonstrating minimal styling with functional dark mode inversion.</p>
+
+    <ul>
+        <li>Optima typeface</li>
+        <li>System default layout engine</li>
+        <li>Conditional image inversion</li>
+        <li>High contrast borders</li>
+    </ul>
+
+    <h2>Visual References</h2>
+    
+    <p>
+        <img src="https://placehold.co/400x300/png" alt="Placeholder 1">
+    </p>
+
+    <h3>Sub-section Details</h3>
+    <p>Details about the pitch go here. The images below will invert color values when dark mode is active.</p>
+
+    <p>
+        <img src="https://placehold.co/600x200/png" alt="Placeholder 2">
+    </p>
+
+    <script>
+        function toggleTheme() {
+            document.body.classList.toggle('dark-mode');
+        }
+    </script>
+</body>
+</html>
+
